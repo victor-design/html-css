@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to top,rgb(0,0,0,0.5)20%,),url("/Images/T01.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+}
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+.logo{
+    color: orange
+    font-size: 35px;
+    font font-family: Arial;
+    padding-left: 20px;
+    padding-top: 10px;
+    float :left;
+}
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+ul{
+    display: flex;
+    float: left
+    justify-content: space-between;
+    allign-items: center;
+
+}
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-out;
+}
+ul li a:hover{
+    color: maroon;
+}
+.title{
+    width: 1200px;
+    height: 400px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+title h1{
+    cursor: pointer;
+    color: white;
+    font-size: 85px;
+    font-family: cursive;
+}
+.button{
+    position: absolute;
+    top: 51%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.btn{
+    color: black;
+    padding: 5px 20px;
+    font-size: 18px;
+    text-decoration: none;
+    border: 1px solid black;
+}
+.btn:hover{
+    background: black;
+    color: white;
+    transition: 0.4s ease-out;
+}
+.navbar ul li a:hover{
+    color: yellow;
+}
